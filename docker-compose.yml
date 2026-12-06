@@ -1,0 +1,5 @@
+services:
+  web:
+    image: yankli/hello-action:latest
+    ports: 
+      - "8080:8080"
