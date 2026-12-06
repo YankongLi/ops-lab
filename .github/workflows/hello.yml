@@ -1,0 +1,10 @@
+name: My Hello Github Action
+
+on: [push]
+
+jobs:
+  say-hello:
+    runs-on: unbuntu-latest
+    steps:
+      - name: Print Hello
+        run: echo "Hello GitHub Actions! 我要开始学 CI/CD 了！"
