@@ -7,4 +7,4 @@ jobs:
     runs-on: unbuntu-latest
     steps:
       - name: Print Hello
-        run: echo "Hello GitHub Actions! 我要开始学 CI/CD 了！"
+        run: echo "Hello GitHub Actions! 我要开始学 CI/CD 了"
