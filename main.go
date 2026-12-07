@@ -7,7 +7,7 @@ import (
 
 func main() {
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintf(w, "Hello from GitHub Actions Docker Build! 第一次修改\n")
+		fmt.Fprintf(w, "Hello from GitHub Actions Docker Build! 第二次修改\n")
 	})
 	fmt.Println("Server started on :8080")
 	http.ListenAndServe(":8080", nil)
