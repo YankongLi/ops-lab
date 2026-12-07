@@ -38,7 +38,6 @@ jobs:
           username: ${{ secrets.SERVER_USER }}
           key: ${{ secrets.SERVER_SSH_KEY }}
           # 连上服务器后执行的命令
-          use_insecure_cipher: true
           script: |
             echo "成功连上服务器，开始拉取最新镜像..."
             cd ~/GithubAction/step1
